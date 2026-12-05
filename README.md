@@ -15,16 +15,16 @@
 <p align="center">
   <a href="https://github.com/Darcy-1024/dcelysion-home" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/mission-01-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/mission-01-light.svg" />
-      <img alt="Mission 01: dcelysion-home" src="./assets/projects/mission-01-dark.svg" width="49%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-01-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-01-light.svg?v=2" />
+      <img alt="Mission 01: dcelysion-home" src="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-01-dark.svg?v=2" width="49%" />
     </picture>
   </a>
   <a href="https://github.com/Darcy-1024/svelte-music-panel" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/mission-02-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/mission-02-light.svg" />
-      <img alt="Mission 02: svelte-music-panel" src="./assets/projects/mission-02-dark.svg" width="49%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-02-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-02-light.svg?v=2" />
+      <img alt="Mission 02: svelte-music-panel" src="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-02-dark.svg?v=2" width="49%" />
     </picture>
   </a>
 </p>
@@ -32,16 +32,16 @@
 <p align="center">
   <a href="https://github.com/Darcy-1024/svelte-weather-panel" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/mission-03-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/mission-03-light.svg" />
-      <img alt="Mission 03: svelte-weather-panel" src="./assets/projects/mission-03-dark.svg" width="49%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-03-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-03-light.svg?v=2" />
+      <img alt="Mission 03: svelte-weather-panel" src="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-03-dark.svg?v=2" width="49%" />
     </picture>
   </a>
   <a href="https://github.com/Darcy-1024/Darcy-1024" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/mission-04-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/mission-04-light.svg" />
-      <img alt="Mission 04: Darcy-1024 Profile" src="./assets/projects/mission-04-dark.svg" width="49%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-04-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-04-light.svg?v=2" />
+      <img alt="Mission 04: Darcy-1024 Profile" src="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-04-dark.svg?v=2" width="49%" />
     </picture>
   </a>
 </p>
