@@ -10,7 +10,45 @@
 
 <br/>
 
-### `[01]` TECH ARSENAL
+### `[01]` FEATURED MISSIONS
+
+<p align="center">
+  <a href="https://github.com/Darcy-1024/dcelysion-home" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/mission-01-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/mission-01-light.svg" />
+      <img alt="Mission 01: dcelysion-home" src="./assets/projects/mission-01-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/Darcy-1024/svelte-music-panel" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/mission-02-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/mission-02-light.svg" />
+      <img alt="Mission 02: svelte-music-panel" src="./assets/projects/mission-02-dark.svg" width="49%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Darcy-1024/svelte-weather-panel" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/mission-03-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/mission-03-light.svg" />
+      <img alt="Mission 03: svelte-weather-panel" src="./assets/projects/mission-03-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/Darcy-1024/Darcy-1024" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/mission-04-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/mission-04-light.svg" />
+      <img alt="Mission 04: Darcy-1024 Profile" src="./assets/projects/mission-04-dark.svg" width="49%" />
+    </picture>
+  </a>
+</p>
+
+<br/>
+
+### `[02]` TECH ARSENAL
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=white&labelColor=C81E1E" alt="TypeScript" />
@@ -31,7 +69,7 @@
 
 <br/>
 
-### `[02]` TELEMETRY · GITHUB STREAK
+### `[03]` TELEMETRY · GITHUB STREAK
 
 <div align="center">
   <picture>
@@ -43,7 +81,7 @@
 
 <br/>
 
-### `[03]` COMMUNICATIONS
+### `[04]` COMMUNICATIONS
 
 <p align="center">
   <a href="https://dcelysion.cn" target="_blank" title="Visit DcElysion Homepage">
