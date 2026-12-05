@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="310" viewBox="0 0 840 310" fill="none">
+  <defs>
+    <linearGradient id="evaTitleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF3B1D"/>
+      <stop offset="55%" stop-color="#FF6B35"/>
+      <stop offset="100%" stop-color="#FFB347"/>
+    </linearGradient>
+    <radialGradient id="evaGlow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#FF4D2E" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#FF4D2E" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hexGrid" width="36" height="31.176" patternUnits="userSpaceOnUse">
+      <path d="M18 0 L36 10.392 L36 20.784 L18 31.176 L0 20.784 L0 10.392 Z" fill="none" stroke="#FF6B35" stroke-opacity="0.08" stroke-width="0.9"/>
+    </pattern>
+    <linearGradient id="quoteBorder" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF3B1D"/>
+      <stop offset="100%" stop-color="#FFB347"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="838" height="308" rx="10" fill="#0B0E14" stroke="#262C36" stroke-width="1"/>
+  <rect x="1" y="1" width="838" height="308" rx="10" fill="url(#hexGrid)"/>
+  <rect x="1" y="1" width="838" height="308" rx="10" fill="url(#evaGlow)"/>
+
+  <!-- 四角 L 型战术瞄准框 -->
+  <path d="M16 32 L16 16 L32 16" stroke="#FF4D2E" stroke-width="2"/>
+  <path d="M808 16 L824 16 L824 32" stroke="#FF4D2E" stroke-width="2"/>
+  <path d="M16 278 L16 294 L32 294" stroke="#FF4D2E" stroke-width="2"/>
+  <path d="M808 294 L824 294 L824 278" stroke="#FF4D2E" stroke-width="2"/>
+
+  <!-- 顶部 MAGI 状态栏 -->
+  <text x="38" y="37" fill="#8B949E" font-family="Consolas, 'JetBrains Mono', 'Courier New', monospace" font-size="12" letter-spacing="1.8">
+    MAGI SYSTEM // PROFILE_UNIT_01
+  </text>
+  <circle cx="654" cy="33" r="4" fill="#FF4D2E">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="666" y="37" fill="#FFB347" font-family="Consolas, 'JetBrains Mono', 'Courier New', monospace" font-size="12" letter-spacing="1.2">
+    SYNC 100.0% · ACTIVE
+  </text>
+  <line x1="36" y1="50" x2="804" y2="50" stroke="#21262D" stroke-width="1"/>
+
+  <!-- 主标题 -->
+  <text x="420" y="92" text-anchor="middle" fill="#8B949E" font-family="Consolas, 'JetBrains Mono', monospace" font-size="13" letter-spacing="5">
+    HELLO, I'M
+  </text>
+  <text x="420" y="144" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="6" fill="url(#evaTitleGrad)">
+    DARCY
+  </text>
+  <text x="420" y="168" text-anchor="middle" fill="#6E7681" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12" letter-spacing="3">
+    [ ID: DARCY-1024 // CODE · DESIGN · SYSTEMS ]
+  </text>
+
+  <!-- 引言卡片 -->
+  <rect x="105" y="192" width="630" height="84" rx="6" fill="#12161F" fill-opacity="0.92" stroke="#2D333B" stroke-width="1"/>
+  <rect x="105" y="192" width="4" height="84" rx="2" fill="url(#quoteBorder)"/>
+  <text x="716" y="211" text-anchor="end" fill="#FF4D2E" fill-opacity="0.6" font-family="Consolas, monospace" font-size="12" letter-spacing="1.2">
+    NERV // ARCHIVE
+  </text>
+  <text x="132" y="232" fill="#E6EDF3" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" letter-spacing="0.5">
+    “God’s in his heaven, All’s right with the world.”
+  </text>
+  <text x="716" y="260" text-anchor="end" fill="#FFB347" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12" letter-spacing="1.2">
+    — TOKYO-3 // TERMINAL 01
+  </text>
+</svg>
