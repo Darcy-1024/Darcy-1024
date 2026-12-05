@@ -73,9 +73,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Darcy-1024&background=00000000&border=30363D&stroke=30363D&ring=FF4D2E&fire=FF6B35&currStreakNum=FF4D2E&currStreakLabel=FFB347&sideNums=E6EDF3&sideLabels=E6EDF3&dates=8B949E" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Darcy-1024&background=00000000&border=D0D7DE&stroke=D0D7DE&ring=D9381E&fire=E85D26&currStreakNum=D9381E&currStreakLabel=C81E1E&sideNums=24292F&sideLabels=24292F&dates=57606A" />
-    <img alt="Darcy-1024 GitHub Streak" src="https://streak-stats.demolab.com/?user=Darcy-1024&background=00000000&border=30363D&stroke=30363D&ring=FF4D2E&fire=FF6B35&currStreakNum=FF4D2E&currStreakLabel=FFB347&sideNums=E6EDF3&sideLabels=E6EDF3&dates=8B949E" loading="lazy" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/streak-output/github-streak-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/streak-output/github-streak-light.svg" />
+    <img alt="Darcy-1024 GitHub Streak" src="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/streak-output/github-streak-dark.svg" loading="lazy" />
   </picture>
 </div>
 
