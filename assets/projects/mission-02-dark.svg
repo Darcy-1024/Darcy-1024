@@ -1,4 +1,4 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="412" height="156" viewBox="0 0 412 156" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="156" viewBox="0 0 412 156" fill="none">
   <defs>
     <pattern id="hex_mission-02_dark" width="28" height="24.248" patternUnits="userSpaceOnUse">
       <path d="M14 0 L28 8.082 L28 16.165 L14 24.248 L0 16.165 L0 8.082 Z" fill="none" stroke="#FF4D2E" stroke-opacity="0.06" stroke-width="0.8"/>
@@ -26,7 +26,7 @@
   <!-- 项目标题与描述 -->
   <text x="20" y="64" fill="#E6EDF3" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0.4">svelte-music-panel</text>
   <text x="20" y="86" fill="#8B949E" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">Zero-dependency Svelte 5 music player component</text>
-  <text x="20" y="104" fill="#8B949E" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">Audio engine, playlist, MediaSession & modes</text>
+  <text x="20" y="104" fill="#8B949E" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">Audio engine, playlist, MediaSession &amp; modes</text>
 
   <!-- 技术标签 -->
   <rect x="20" y="118" width="80" height="22" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
