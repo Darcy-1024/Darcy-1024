@@ -37,11 +37,11 @@
       <img alt="Mission 03: svelte-weather-panel" src="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-03-dark.svg?v=2" width="49%" />
     </picture>
   </a>
-  <a href="https://github.com/Darcy-1024/Darcy-1024" target="_blank">
+  <a href="https://blog.dcelysion.cn/" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-04-dark.svg?v=2" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-04-light.svg?v=2" />
-      <img alt="Mission 04: Darcy-1024 Profile" src="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-04-dark.svg?v=2" width="49%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-04-dark.svg?v=3" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-04-light.svg?v=3" />
+      <img alt="Mission 04: DcElysion Blog" src="https://raw.githubusercontent.com/Darcy-1024/Darcy-1024/main/assets/projects/mission-04-dark.svg?v=3" width="49%" />
     </picture>
   </a>
 </p>
