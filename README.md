@@ -60,6 +60,8 @@
 | [`origin-route-probe`](https://github.com/Darcy-1024/origin-route-probe) | 多源站点测速与自动线路探测工具 | [Demo](https://darcy-1024.github.io/origin-route-probe/) |
 | [`svelte-share-poster`](https://github.com/Darcy-1024/svelte-share-poster) | Svelte 5 分享海报弹窗与独立 TypeScript Canvas 排版引擎 | [Demo](https://darcy-1024.github.io/svelte-share-poster/) |
 | [`svelte-wallpaper-stage`](https://github.com/Darcy-1024/svelte-wallpaper-stage) | Svelte 5 响应式壁纸舞台（解码预加载、视频背景与省流/动效适配） | [Demo](https://darcy-1024.github.io/svelte-wallpaper-stage/) |
+| [`svelte-friend-link-generator`](https://github.com/Darcy-1024/svelte-friend-link-generator) | Svelte 5 友链申请生成器（实时预览、多格式输出与纯 TypeScript 校验核心） | [Demo](https://darcy-1024.github.io/svelte-friend-link-generator/) |
+| [`markdown-auto-gallery`](https://github.com/Darcy-1024/markdown-auto-gallery) | 零依赖 TypeScript Markdown/MDX 图片提取与自动相册投影库 | [Demo](https://darcy-1024.github.io/markdown-auto-gallery/) |
 
 <br/>
 
