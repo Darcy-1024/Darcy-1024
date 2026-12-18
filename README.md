@@ -48,6 +48,19 @@
 
 <br/>
 
+#### `// OPEN-SOURCE MODULES`
+
+| Module | Focus | Live Demo |
+|---|---|---|
+| [`svelte-music-panel`](https://github.com/Darcy-1024/svelte-music-panel) | Svelte 5 音乐面板、音频引擎与可选移动端迷你播放条 | [Demo](https://darcy-1024.github.io/svelte-music-panel/) |
+| [`svelte-weather-panel`](https://github.com/Darcy-1024/svelte-weather-panel) | Svelte 5 天气面板与带取消/缓存控制的 TypeScript 客户端 | [Demo](https://darcy-1024.github.io/svelte-weather-panel/) |
+| [`wallpaper-accent`](https://github.com/Darcy-1024/wallpaper-accent) | 基于 OKLCH 的壁纸主色自动提取与主题色联动 | [Demo](https://darcy-1024.github.io/wallpaper-accent/) |
+| [`rehype-bilibili-card`](https://github.com/Darcy-1024/rehype-bilibili-card) | Markdown / Rehype Bilibili 视频卡片与播放器插件 | [Demo](https://darcy-1024.github.io/rehype-bilibili-card/) |
+| [`rehype-diagram-panzoom`](https://github.com/Darcy-1024/rehype-diagram-panzoom) | Mermaid / SVG 图表拖拽缩放与全屏预览插件 | [Demo](https://darcy-1024.github.io/rehype-diagram-panzoom/) |
+| [`origin-route-probe`](https://github.com/Darcy-1024/origin-route-probe) | 多源站点测速与自动线路探测工具 | [Demo](https://darcy-1024.github.io/origin-route-probe/) |
+
+<br/>
+
 ### `[02]` TECH ARSENAL
 
 <p align="center">
