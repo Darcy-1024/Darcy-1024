@@ -58,6 +58,8 @@
 | [`rehype-bilibili-card`](https://github.com/Darcy-1024/rehype-bilibili-card) | Markdown / Rehype Bilibili 视频卡片与播放器插件 | [Demo](https://darcy-1024.github.io/rehype-bilibili-card/) |
 | [`rehype-diagram-panzoom`](https://github.com/Darcy-1024/rehype-diagram-panzoom) | Mermaid / SVG 图表拖拽缩放与全屏预览插件 | [Demo](https://darcy-1024.github.io/rehype-diagram-panzoom/) |
 | [`origin-route-probe`](https://github.com/Darcy-1024/origin-route-probe) | 多源站点测速与自动线路探测工具 | [Demo](https://darcy-1024.github.io/origin-route-probe/) |
+| [`svelte-share-poster`](https://github.com/Darcy-1024/svelte-share-poster) | Svelte 5 分享海报弹窗与独立 TypeScript Canvas 排版引擎 | [Demo](https://darcy-1024.github.io/svelte-share-poster/) |
+| [`svelte-wallpaper-stage`](https://github.com/Darcy-1024/svelte-wallpaper-stage) | Svelte 5 响应式壁纸舞台（解码预加载、视频背景与省流/动效适配） | [Demo](https://darcy-1024.github.io/svelte-wallpaper-stage/) |
 
 <br/>
 
